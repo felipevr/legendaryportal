@@ -5,7 +5,25 @@ export default function VideoSection() {
   // todo: remove mock functionality
   const videos = [
     {
-      title: "Desafio Reto TOP ONE #572 - Track Transformação- Curitiba - Brasil - De 07 a 10 de Junho de 2023",
+      title: "Desafio TOP #867 - Track Ponte de Pedra - Campo Grande - Brasil - De 07 a 10 de Julho de 2025",
+      channel: "Legendários Campo Grande",
+      subscribers: "5.56K",
+      videoId: "RRBLpX6UFDo"
+    },
+    {
+      title: "Desafio TOP #801 - Track Ponte de Pedra - Campo Grande - Brasil - De 30 de janeiro a 02 de fevereiro de 2025",
+      channel: "Legendários Campo Grande",
+      subscribers: "5.56K",
+      videoId: "QDgV3T6tptI"
+    },
+    {
+      title: "Desafio TOP #876 - Track Ponte de Pedra - Campo Grande - Brasil - De 07 a 10 de Julho de 2025",
+      channel: "Legendários Campo Grande",
+      subscribers: "5.56K",
+      videoId: "RRBLpX6UFDo"
+    },
+    {
+      title: "Desafio TOP ONE #682 - Track Ponte de Pedra - Campo Grande - Brasil - De 07 a 10 de Junho de 2023",
       channel: "Legendários Paraná",
       subscribers: "5.56K",
       videoId: "CZcEKzzYc1A"
@@ -17,28 +35,10 @@ export default function VideoSection() {
       videoId: "l-8oFiAgE04"
     },
     {
-      title: "Desafio Reto TOP513 - Track Superação - Maringá - Brasil - De 25 a 28 de Maio de 2023",
+      title: "Desafio TOP667 - Track Ponte de Pedra - Campo Grande - Brasil - De 25 a 28 de Maio de 2023",
       channel: "Legendários Paraná",
       subscribers: "5.56K",
       videoId: "gPq-25Qc7hY"
-    },
-    {
-      title: "Desafio Reto TOP510 - Track Transformação - Curitiba - Brasil - De 28 de Abril a 01 de Maio de 2023",
-      channel: "Legendários Paraná",
-      subscribers: "5.56K",
-      videoId: "Eyg4sKfbzLQ"
-    },
-    {
-      title: "Histórias Dignas de Serem Contadas. Ep #05 Legendário #28113 Saulo Lins",
-      channel: "Legendários Paraná",
-      subscribers: "5.56K",
-      videoId: "3QW4BFdahwQ"
-    },
-    {
-      title: "Histórias Dignas de Serem Contadas. Ep #02 Legendários #20.568 Betão e Legendário #34.605 Rafael",
-      channel: "Legendários Paraná",
-      subscribers: "5.56K",
-      videoId: "8ChMsqnLjnk"
     }
   ];
 

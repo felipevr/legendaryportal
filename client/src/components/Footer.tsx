@@ -101,7 +101,7 @@ export default function Footer() {
 
         <div className="border-t border-card-border mt-8 pt-8 text-center">
           <p className="text-muted-foreground text-sm">
-            © 2024 Legendários. Todos os direitos reservados.
+            © 2025 Legendários. Todos os direitos reservados.
           </p>
         </div>
       </div>

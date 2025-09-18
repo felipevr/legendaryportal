@@ -9,21 +9,21 @@ export default function EventsSection() {
       subtitle: "Solteiros 18 a 29 anos (Transformação)",
       dates: "15 a 18 de maio",
       location: "Curitiba, PR",
-      price: "R$1490,00",
+      price: "R$1690,00",
       installments: "em até 10x (com acréscimo)",
-      status: "open" as const,
+      status: "closed" as const,
       registrationUrl: "https://www.e-inscricao.com/legendariosorgbr/top1011",
       documentsUrl: "https://example.com/docs"
     },
     {
-      title: "TOP 1009",
-      subtitle: "Track Transformação",
-      dates: "01 a 05 de maio",
-      location: "Curitiba, PR",
-      price: "R$1490,00",
+      title: "TOP 910",
+      subtitle: "Track Ponte de Pedra",
+      dates: "20 a 23 de novembro",
+      location: "Campo Grande, MS",
+      price: "R$1690,00",
       installments: "em até 10x (com acréscimo)",
-      status: "closed" as const,
-      documentsUrl: "https://example.com/docs"
+      status: "open" as const,
+      documentsUrl: "https://ticketandgo.com.br/lgnd-top-910-ponte-de-pedra?id=289600c6-2e98-4a27-8d7b-c923131452a4&fbclid=PAb21jcAM3uq5leHRuA2FlbQIxMQABp8WZEgjI6-4fKPn01LF33Ecb9f0xpgNXv_h70h_kUriChij3a1R10A3OZTsx_aem_uaixui5QSfNQ_YKYhUaVrA"
     }
   ];
 
