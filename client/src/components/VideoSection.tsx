@@ -5,41 +5,47 @@ export default function VideoSection() {
   // todo: remove mock functionality
   const videos = [
     {
-      title: "Desafio TOP #867 - Track Ponte de Pedra - Campo Grande - Brasil - De 07 a 10 de Julho de 2025",
+      title:
+        "Desafio TOP #867 - Track Ponte de Pedra - Campo Grande - Brasil - De 07 a 10 de Julho de 2025",
       channel: "Legendários Campo Grande",
       subscribers: "5.56K",
-      videoId: "RRBLpX6UFDo"
+      videoId: "RRBLpX6UFDo",
     },
     {
-      title: "Desafio TOP #801 - Track Ponte de Pedra - Campo Grande - Brasil - De 30 de janeiro a 02 de fevereiro de 2025",
+      title:
+        "Desafio TOP #801 - Track Ponte de Pedra - Campo Grande - Brasil - De 30 de janeiro a 02 de fevereiro de 2025",
       channel: "Legendários Campo Grande",
       subscribers: "5.56K",
-      videoId: "QDgV3T6tptI"
+      videoId: "QDgV3T6tptI",
     },
     {
-      title: "Desafio TOP #876 - Track Ponte de Pedra - Campo Grande - Brasil - De 07 a 10 de Julho de 2025",
+      title:
+        "Desafio TOP #876 - Track Ponte de Pedra - Campo Grande - Brasil - De 07 a 10 de Julho de 2025",
       channel: "Legendários Campo Grande",
       subscribers: "5.56K",
-      videoId: "RRBLpX6UFDo"
+      videoId: "RRBLpX6UFDo",
     },
     {
-      title: "Desafio TOP ONE #682 - Track Ponte de Pedra - Campo Grande - Brasil - De 07 a 10 de Junho de 2023",
+      title:
+        "Desafio TOP ONE #682 - Track Ponte de Pedra - Campo Grande - Brasil - De 07 a 10 de Junho de 2023",
       channel: "Legendários Paraná",
       subscribers: "5.56K",
-      videoId: "CZcEKzzYc1A"
+      videoId: "CZcEKzzYc1A",
     },
     {
-      title: "Histórias Dignas de Serem Contadas. Ep #01 Legendário #11.300, Antero Ribeiro",
+      title:
+        "Histórias Dignas de Serem Contadas. Ep #01 Legendário #11.300, Antero Ribeiro",
       channel: "Legendários Paraná",
       subscribers: "5.56K",
-      videoId: "l-8oFiAgE04"
+      videoId: "l-8oFiAgE04",
     },
     {
-      title: "Desafio TOP667 - Track Ponte de Pedra - Campo Grande - Brasil - De 25 a 28 de Maio de 2023",
+      title:
+        "Desafio TOP667 - Track Ponte de Pedra - Campo Grande - Brasil - De 25 a 28 de Maio de 2023",
       channel: "Legendários Paraná",
       subscribers: "5.56K",
-      videoId: "gPq-25Qc7hY"
-    }
+      videoId: "gPq-25Qc7hY",
+    },
   ];
 
   return (

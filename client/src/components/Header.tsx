@@ -12,7 +12,7 @@ export default function Header() {
   };
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-gray-900/95 backdrop-blur-sm border-b border-gray-700">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
@@ -22,7 +22,7 @@ export default function Header() {
               alt="Legendários Logo" 
               className="w-10 h-10 rounded-full"
             />
-            <span className="font-heading font-bold text-xl text-primary">
+            <span className="font-heading font-bold text-xl text-primary uppercase">
               Legendários
             </span>
           </div>
@@ -31,35 +31,35 @@ export default function Header() {
           <nav className="hidden md:flex items-center space-x-8">
             <a 
               href="#inicio" 
-              className="text-foreground hover:text-primary transition-colors font-medium"
+              className="text-white hover:text-primary transition-colors font-medium"
               data-testid="link-inicio"
             >
               Início
             </a>
             <a 
               href="#sobre" 
-              className="text-foreground hover:text-primary transition-colors font-medium"
+              className="text-white hover:text-primary transition-colors font-medium"
               data-testid="link-sobre"
             >
               Sobre
             </a>
             <a 
               href="#eventos" 
-              className="text-foreground hover:text-primary transition-colors font-medium"
+              className="text-white hover:text-primary transition-colors font-medium"
               data-testid="link-eventos"
             >
               Eventos
             </a>
             <a 
               href="#videos" 
-              className="text-foreground hover:text-primary transition-colors font-medium"
+              className="text-white hover:text-primary transition-colors font-medium"
               data-testid="link-videos"
             >
               Vídeos
             </a>
             <a 
               href="#global" 
-              className="text-foreground hover:text-primary transition-colors font-medium"
+              className="text-white hover:text-primary transition-colors font-medium"
               data-testid="link-global"
             >
               Global
@@ -80,11 +80,11 @@ export default function Header() {
 
         {/* Mobile Navigation */}
         {isMenuOpen && (
-          <div className="md:hidden py-4 border-t border-border">
+          <div className="md:hidden py-4 border-t border-gray-700">
             <nav className="flex flex-col space-y-4">
               <a 
                 href="#inicio" 
-                className="text-foreground hover:text-primary transition-colors font-medium py-2"
+                className="text-white hover:text-primary transition-colors font-medium py-2"
                 onClick={() => setIsMenuOpen(false)}
                 data-testid="link-mobile-inicio"
               >
@@ -92,7 +92,7 @@ export default function Header() {
               </a>
               <a 
                 href="#sobre" 
-                className="text-foreground hover:text-primary transition-colors font-medium py-2"
+                className="text-white hover:text-primary transition-colors font-medium py-2"
                 onClick={() => setIsMenuOpen(false)}
                 data-testid="link-mobile-sobre"
               >
@@ -100,7 +100,7 @@ export default function Header() {
               </a>
               <a 
                 href="#eventos" 
-                className="text-foreground hover:text-primary transition-colors font-medium py-2"
+                className="text-white hover:text-primary transition-colors font-medium py-2"
                 onClick={() => setIsMenuOpen(false)}
                 data-testid="link-mobile-eventos"
               >
@@ -108,7 +108,7 @@ export default function Header() {
               </a>
               <a 
                 href="#videos" 
-                className="text-foreground hover:text-primary transition-colors font-medium py-2"
+                className="text-white hover:text-primary transition-colors font-medium py-2"
                 onClick={() => setIsMenuOpen(false)}
                 data-testid="link-mobile-videos"
               >
@@ -116,7 +116,7 @@ export default function Header() {
               </a>
               <a 
                 href="#global" 
-                className="text-foreground hover:text-primary transition-colors font-medium py-2"
+                className="text-white hover:text-primary transition-colors font-medium py-2"
                 onClick={() => setIsMenuOpen(false)}
                 data-testid="link-mobile-global"
               >
